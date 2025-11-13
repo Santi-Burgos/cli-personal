@@ -1,0 +1,15 @@
+{
+  "name": "feature-cli",
+  "version": "1.0.0",
+  "description": "CLI para generar estructuras de features.",
+  "main": "cli.js",
+  "bin": {
+    "asd": "./cli.js" 
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
